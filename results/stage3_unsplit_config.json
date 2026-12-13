@@ -1,0 +1,46 @@
+{
+  "recommended_numeric": [
+    "n_authors",
+    "n_references",
+    "n_keywords",
+    "title_length",
+    "abstract_length",
+    "missing_keywords",
+    "missing_abstract",
+    "references_per_abstract_word",
+    "log_n_references",
+    "log_n_authors",
+    "log_n_keywords",
+    "log_abstract_length",
+    "references_per_author",
+    "references_squared"
+  ],
+  "recommended_categorical": [
+    "doc_type",
+    "venue"
+  ],
+  "text": [
+    "title",
+    "abstract",
+    "keywords_text"
+  ],
+  "metadata": [
+    "id",
+    "year",
+    "high_impact"
+  ],
+  "tfidf": {
+    "min_df": 5,
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true
+  },
+  "optional_numeric": [
+    "missing_references",
+    "abstract_to_title",
+    "references_x_journal"
+  ]
+}
